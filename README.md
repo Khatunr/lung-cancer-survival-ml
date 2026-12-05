@@ -341,3 +341,47 @@ After running the notebook:
 - SMOTENC is applied only within training pipeline; holdout test data is not resampled.
 - This is a classroom prototype, not a clinical prediction tool. Treatment timing, censoring, sample size, class imbalance, and external validity limit interpretation.
 
+## Assignment 7: Final Project and Responsible AI
+
+### Final Project Deliverables
+This section contains the final updates for the capstone project, including the final report, responsible AI analysis, and updated notebooks.
+
+### Installation Instructions
+To run this project locally, follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/lung-cancer-survival-ml.git
+   cd lung-cancer-survival-ml
+   ```
+2. Install dependencies:
+   pip install -r requirements.txt
+3. Ensure the dataset (lung_cancer_data.csv) is inside the data/ folder.
+
+Usage Instructions
+Run the Jupyter Notebook: Open Assignment_7_Final_Notebook.ipynb and run all cells.
+
+- **Run the Streamlit App:** Open Anaconda Prompt and run:
+   ```bash
+   streamlit run app.py
+   ```
+
+bash
+streamlit run app.py
+Repository Structure
+app.py: Streamlit deployment prototype.
+
+Assignment_7_Final_Notebook.ipynb: Complete machine learning notebook.
+
+Final_Project_Report.pdf: Comprehensive project report.
+
+lung_cancer_survival_pipeline.joblib: Saved machine learning model.
+
+requirements.txt: Required Python libraries.
+
+data/: Folder containing the TCGA dataset.
+
+Disclaimer
+This is an educational prototype only. It is not a medical device and should not be used for clinical decision-making. The model was trained on a small dataset and requires external validation before 
+any real-world use.
+   

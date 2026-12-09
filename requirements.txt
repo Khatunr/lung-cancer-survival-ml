@@ -1,0 +1,15 @@
+# Core (versions match the environment used to train the saved model;
+# scikit-learn MUST stay at 1.7.2 or the saved .joblib model will not load correctly)
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.3.5
+joblib>=1.4
+
+# Dashboard
+streamlit>=1.40
+
+# Notebooks
+imbalanced-learn>=0.13
+shap==0.54.1
+matplotlib>=3.8
+seaborn>=0.13
